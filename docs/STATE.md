@@ -1,0 +1,7 @@
+# Current State
+Phase: 1 – Foundation
+Step: 4 – repo created, memory files written
+Environment: macOS (Apple Silicon). Flutter, Android SDK, Xcode, Node, Git, Homebrew installed. Docker NOT installed (use Homebrew PostgreSQL).
+Done & verified: tools installed
+Next: install PostgreSQL via Homebrew, then create NestJS backend
+Open questions: none (defaults in DECISIONS.md)
