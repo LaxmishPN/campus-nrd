@@ -20,3 +20,4 @@ GoogleService-Info.plist
 
 /generated/prisma
 /generated
+src/generated

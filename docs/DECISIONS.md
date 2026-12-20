@@ -9,3 +9,4 @@
 8. Backend: NestJS, CJS + jest. NestJS Observe and agent skills declined (no third-party data sharing).
 10. Users hold credentials/role/status only; academic profiles (student/teacher/HOD assignment) arrive in Phase 2.
 11. Password hashing: bcryptjs (cost 12), chosen over argon2 to avoid native-build risk. Revisit later.
+12. Generated Prisma client lives in backend/src/generated/prisma (gitignored) so the Nest build output stays in dist/.
