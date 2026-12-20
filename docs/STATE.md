@@ -5,3 +5,4 @@ Environment: macOS (Apple Silicon). Flutter, Android SDK, Xcode, Node, Git, Home
 Done & verified: tools installed
 Next: install PostgreSQL via Homebrew, then create NestJS backend
 Open questions: none (defaults in DECISIONS.md)
+Step 5 done: Homebrew PostgreSQL 17 running, db campus_nrd, user campus (local dev only).
