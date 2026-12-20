@@ -6,3 +6,4 @@
 5. English only.
 6. Stack: Flutter + NestJS + Prisma + PostgreSQL, all free tiers.
 7. Local database via Homebrew PostgreSQL (no Docker on this machine).
+8. Backend: NestJS, CJS + jest. NestJS Observe and agent skills declined (no third-party data sharing).

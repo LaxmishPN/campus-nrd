@@ -1,0 +1,19 @@
+# dependencies and builds
+node_modules/
+dist/
+build/
+coverage/
+
+# secrets: never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+google-services.json
+GoogleService-Info.plist
+
+# OS and editor
+.DS_Store
+.idea/
+*.log
