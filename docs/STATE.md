@@ -7,3 +7,4 @@ Next: install PostgreSQL via Homebrew, then create NestJS backend
 Open questions: none (defaults in DECISIONS.md)
 Step 5 done: Homebrew PostgreSQL 17 running, db campus_nrd, user campus (local dev only).
 Step 6 done: NestJS backend scaffolded in backend/ (CJS + jest, no observe, no agent skills). Runs on port 3000.
+Step 8 done: Prisma 7.10.1 schema + init migration (College, Department, User, RefreshToken, AuditLog).

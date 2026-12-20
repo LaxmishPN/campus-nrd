@@ -7,3 +7,4 @@
 6. Stack: Flutter + NestJS + Prisma + PostgreSQL, all free tiers.
 7. Local database via Homebrew PostgreSQL (no Docker on this machine).
 8. Backend: NestJS, CJS + jest. NestJS Observe and agent skills declined (no third-party data sharing).
+10. Users hold credentials/role/status only; academic profiles (student/teacher/HOD assignment) arrive in Phase 2.

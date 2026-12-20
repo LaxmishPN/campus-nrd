@@ -17,3 +17,6 @@ GoogleService-Info.plist
 .DS_Store
 .idea/
 *.log
+
+/generated/prisma
+/generated
